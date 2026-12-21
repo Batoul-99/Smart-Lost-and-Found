@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "reports": [
+    {
+      "reportId": 201,
+      "reportType": "LOST",
+      "title": "Red backpack",
+      "category": "Personal Belongings",
+      "description": "Small red backpack",
+      "itemDate": "2026-11-20",
+      "locationDescription": "Parking lot B"
+    },
+    {
+      "reportId": 202,
+      "reportType": "LOST",
+      "category": "Clothing",
+      "description": "Record without a title",
+      "itemDate": "2026-11-20",
+      "locationDescription": "Gym"
+    },
+    {
+      "reportId": 203,
+      "reportType": "STOLEN",
+      "title": "Wrong report type",
+      "category": "Clothing",
+      "description": "reportType must be LOST or FOUND",
+      "itemDate": "2026-11-20",
+      "locationDescription": "Gym"
+    },
+    {
+      "reportId": 204,
+      "reportType": "FOUND",
+      "title": "Wrong date format",
+      "category": "Clothing",
+      "itemDate": "20/11/2026",
+      "locationDescription": "Gym"
+    },
+    {
+      "reportId": 205,
+      "reportType": "FOUND",
+      "title": "Unknown category",
+      "category": "Pets",
+      "itemDate": "2026-11-20",
+      "locationDescription": "Garden"
+    },
+    {
+      "reportId": 206,
+      "reportType": "FOUND",
+      "title": "Date in the future",
+      "category": "Clothing",
+      "itemDate": "2099-01-01",
+      "locationDescription": "Gym"
+    },
+    {
+      "reportId": 207,
+      "reportType": "FOUND",
+      "title": "Wrong status",
+      "category": "Clothing",
+      "itemDate": "2026-11-20",
+      "locationDescription": "Gym",
+      "reportStatus": "LOST_FOREVER"
+    },
+    {
+      "reportId": 201,
+      "reportType": "LOST",
+      "title": "Same reportId as the first record",
+      "category": "Personal Belongings",
+      "description": "duplicate id in the file",
+      "itemDate": "2026-11-20",
+      "locationDescription": "Parking lot B"
+    },
+    {
+      "reportId": 208,
+      "reportType": "LOST",
+      "title": "Red backpack",
+      "category": "Personal Belongings",
+      "description": "Same report as the first record",
+      "itemDate": "2026-11-20",
+      "locationDescription": "Parking lot B"
+    }
+  ]
+}

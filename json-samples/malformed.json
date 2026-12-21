@@ -1,0 +1,4 @@
+{
+  "version": 1,
+  "reports": [
+    { "reportType": "LOST", "title": "Missing closing brackets"
